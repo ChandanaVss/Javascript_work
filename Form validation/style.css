@@ -1,0 +1,25 @@
+body{
+    background-color: antiquewhite;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    color: rgb(230, 69, 144);
+}
+
+
+label{
+    color: rgb(45, 45, 139);
+}
+
+#sub{
+    background-color: aliceblue;
+    color: rgb(31, 31, 210);
+    border-radius: 40px;
+}

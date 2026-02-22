@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        #card{
+            width: 250px;
+            padding: 20px;
+            border: 2px solid;
+            border-radius: 10px;
+            margin: 5px;
+            text-align: center;
+            box-shadow: 3px 4px 5px greenyellow;
+        }
+
+        mark{
+            padding: 5px 10px;
+            border: 2px solid blue;
+        }
+
+        img{
+            height: 160px;
+            width: 150px;
+        }
+
+        #cartt{
+            margin-left: 300px;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h2>FlipKart...<span id="cartt">🛒<sup id="cartCount">0</sup></span></h2>
+        <input type="text" name="" id="input" onchange="filterD()" size="90" style="padding: 8px;border-radius: 10px; box-shadow: 10px;">
+    </center>
+
+    <div id="container">
+
+    </div>
+
+    <h1>totalBill:<span id="tb"></span></h1>
+
+    <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <h1>User Registration Form</h1>
+    <section>
+        <br><br>
+        <form action="http://127.0.0.1:5500/Filter/index.html" onsubmit="return valid()">
+            <div>
+                <label for="">Username:</label>
+                <input type="text" id="username" placeholder="enter username">
+                <p id="erroru"></p>
+            </div>
+            <br><br>
+            <div>
+                <label for="">Password:</label>
+                <input type="password" id="password" placeholder="enter password">
+                <p id="errorp"></p>
+            </div>
+            <br><br>
+            <div>
+                <label for="">Email:</label>
+                <input type="email" id="email" placeholder="enter email">
+                <p id="errorem"></p>
+            </div>
+            <br><br>
+            <div>
+                <label for="">PhoneNo:</label>
+                <input type="text" id="Phone" placeholder="enter phone number">
+                <p id="errorph"></p>
+            </div>
+            <br><br>
+            <div>
+                <label for="">Aadhar Number:</label>
+                <input type="text" id="aadhar" placeholder="0000 0000 0000">
+                <p id="erroran"></p>
+            </div>
+            <br><br>
+            <div>
+                <label for="">Pan Number:</label>
+                <input type="text" id="pan" placeholder="enter pan number">
+                <p id="errorpn"></p>
+            </div>
+            <br><br>
+            <input type="submit" id="sub">
+        </form>
+    </section>
+    <script src="./app.js"></script>
+</body>
+
+</html>
